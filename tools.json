@@ -6143,9 +6143,9 @@
  },
  {
   "name": "GribStream",
-  "url": "https://gribstream.com/",
+  "url": "https://gribstream.com/demo/weather-prediction-markets",
   "category": "Data & APIs",
-  "description": "Weather API for researching temperature markets. Compare forecasts across model runs or count how many ensemble members exceed a temperature threshold at a location.",
+  "description": "Compare daily high forecasts at Kalshi and Polymarket stations in nine US cities. Track how many forecasts fall in each temperature range across runs.",
   "venues": [
    "Polymarket",
    "Kalshi"
@@ -6156,13 +6156,13 @@
   "github": null,
   "backers": null,
   "status": "live",
-  "status_note": "Forecast Time Machine loads. The wind power sampling study was published on 2026-12-23 and updated on 2026-12-28.",
-  "last_verified": "2026-12-29",
+  "status_note": "The weather dashboard loads. Its guide was published on 2026-12-29 and updated on 2026-12-30.",
+  "last_verified": "2026-12-30",
   "sources": [
    "https://gribstream.com/#pricing",
    "https://gribstream.com/docs",
-   "https://gribstream.com/demo/forecast-time-machine",
-   "https://gribstream.com/blog/wind-power-forecast-sampling-frequency",
+   "https://gribstream.com/demo/weather-prediction-markets",
+   "https://gribstream.com/blog/kalshi-polymarket-weather-forecast-backtest",
    "https://github.com/jattree/weather-edge",
    "https://github.com/mido171/weather_forecating_predictionmarkets"
   ]
